@@ -48,4 +48,5 @@ Tipo de proyecto: Windows Forms (.NET)
 
 ## Evidencias del funcionamiento del sistema
 
-                                                                                                (UCE) UNIVERSIDAD CENTRAL DEL ESTE
+                                                  UNIVERSIDAD CENTRAL DEL ESTE (UCE)
+                                                  PROGRAMACION BASICA (C#)
