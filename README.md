@@ -18,7 +18,6 @@ Tipo de proyecto: Windows Forms (.NET)
 
 ## Descripción
 Este proyecto consiste en desarrollar una aplicación de escritorio para el gimnasio FitZona, que permite registrar los datos de los clientes,
-
 seleccionar un plan de inscripción, agregar servicios adicionales y calcular el monto mensual que deben pagar según la forma de pago elegida.
 
 
@@ -66,7 +65,6 @@ Solicitar confirmación antes de salir del programa.
 ## ¿Qué hará el programa?
 
 El programa permitirá registrar clientes del gimnasio, seleccionar su plan de inscripción y los servicios adicionales que deseen contratar. 
-
 También permitirá elegir la forma de pago y calcular automáticamente el monto mensual correspondiente.
 
 ## Datos de entrada
