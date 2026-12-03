@@ -1,6 +1,6 @@
 # UNIVERSIDAD CENTRAL DEL ESTE (UCE)
 
-Práctica – Programación Básica
+## Práctica – Programación Básica
 
 Estudiante: Narelin Vittini
 
