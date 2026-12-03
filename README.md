@@ -17,9 +17,9 @@ Entorno de desarrollo: Visual Studio
 Tipo de proyecto: Windows Forms (.NET)
 
 ## Descripción
-Este proyecto consiste en desarrollar una aplicación de escritorio para el gimnasio FitZona, que permite registrar los datos de los clientes, seleccionar un plan de 
+Este proyecto consiste en desarrollar una aplicación de escritorio para el gimnasio FitZona, que permite registrar los datos de los clientes,
 
-inscripción, agregar servicios adicionales y calcular el monto mensual que deben pagar según la forma de pago elegida.
+seleccionar un plan de inscripción, agregar servicios adicionales y calcular el monto mensual que deben pagar según la forma de pago elegida.
 
 
 ## Elementos utilizados
@@ -133,7 +133,17 @@ Total a pagar.
 
 ## Evidencias del funcionamiento del sistema
 
+### 1. Pantalla Inicial
 
+![Pantalla Inicial](Inicial.png)
 
-                                                  UNIVERSIDAD CENTRAL DEL ESTE (UCE)
-                                                  PROGRAMACION BASICA (C#)
+### 2. Pantalla Funcional
+
+![Pantalla Funcional](Funcional.png)
+
+### 3. Validacion
+
+![Validaciones](Validacion.png)
+
+ UNIVERSIDAD CENTRAL DEL ESTE (UCE)
+ PROGRAMACION BASICA (C#)
